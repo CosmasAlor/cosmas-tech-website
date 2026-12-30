@@ -1,0 +1,16 @@
+{
+ "headline": "Manage your MikroTik from anywhere",
+ "intro": "Online Mikhmon, VPS remote access and MikroTik configuration for your hotspot business.",
+ "tagline": "Empowering Tomorrow’s Tech",
+ "whatsapp": "211912399595",
+ "email": "info@cosmas.tech",
+ "payments": "cash or mobile money (MoMo)",
+ "coverage": "Setup on site or online",
+ "hours": "24/7",
+ "services": "Mikhmon online | Use Mikhmon from any browser. Manage your hotspot, create vouchers and check sales.\nVPS remote access | Reach your MikroTik from anywhere through our server.\nMikroTik configuration | We set up your router so it is ready for customers.\nHotspot and PPPoE setup | Login pages, user profiles, speed limits and packages.\nSupport and troubleshooting | Get help when your router or hotspot stops working.",
+ "plans": "Mikhmon online | Your panel, hosted for you | $10 / month\nVPS remote access | Reach your router from anywhere | $10 / month\nMikroTik configuration | Router setup, on site or online | Ask for a quote",
+ "faq": "Do I need a public IP address? | Usually not. Your router can connect out to our server. Contact us to check your setup.\nWhat do I need to start? | A MikroTik router with an internet connection.\nHow can I pay? | Cash or mobile money (MoMo).\nCan I manage my hotspot from a phone? | Yes. Open Mikhmon in your phone browser.\nDo you come to my location? | Yes, we offer setup on site, or we can do it online.\nWhen can I reach you? | We are open 24/7.",
+ "mikhmon": "Vouchers | Create single or bulk vouchers and print them for your customers.\nUser profiles | Set speed limits, validity and price for each package.\nActive users | See who is connected and remove a user when you need to.\nSales reports | Check what you sold by day or month.",
+ "needs": "A MikroTik router | Tell us the model so we can check it suits your hotspot.\nAn internet connection | Any provider that keeps your router online.\nYour packages | The durations, speeds and prices you want to sell.",
+ "support": "On site | We come to your location to set up the router.\nOnline | We configure and troubleshoot remotely.\nAny time | We are open 24/7. Message us on WhatsApp."
+}
