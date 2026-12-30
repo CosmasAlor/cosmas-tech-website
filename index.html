@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cosmas Tech | MikroTik hotspot and PPPoE billing</title></head>
+<body style="background:#081226;color:#edf4ff;font-family:system-ui"><p id="status">Loading Cosmas Tech…</p>
+<script>
+(async () => {
+  try {
+    const get = async f => { const r = await fetch(f, {cache: 'no-cache'}); if (!r.ok) throw f; return r; };
+    const c = await (await get('content.json')).json();
+    let page = await (await get('template.html')).text();
+    const e = s => String(s).trim().replace(/[&<>"']/g, m => '&#' + m.charCodeAt(0) + ';');
+    const rows = k => c[k].split('\n').filter(l => l.trim()).map(l => l.split('|').map(e));
+    const v = {};
+    for (const k in c) v[k] = e(c[k]);
+    v.whatsapp = c.whatsapp.replace(/\D/g, '');
+    const list = (k, fn) => rows(k).map(fn).join('');
+    v.services = list('services', ([a, b = '']) => `<article><h3>${a}</h3><p>${b}</p></article>`);
+    v.options = list('services', ([a]) => `<option>${a}</option>`);
+    v.plans = list('plans', ([a, b = '', p = '']) => `<article><div><h3>${a}</h3><p>${b}</p></div><span class="price">${p}</span><a class="btn ghost" href="#contact">Ask about this</a></article>`);
+    v.faq = list('faq', ([q, a = '']) => `<details><summary>${q}</summary><p>${a}</p></details>`);
+    for (const k of ['mikhmon', 'needs', 'support']) v[k] = list(k, ([a, b = '']) => `<div><h3>${a}</h3><p>${b}</p></div>`);
+    page = page.replace(/\{\{(\w+)\}\}/g, (m, k) => v[k] ?? '').replace(/<a href="admin\.php[^"]*">Log in<\/a>/, '');
+    document.open(); document.write(page); document.close();
+  } catch (err) {
+    document.getElementById('status').textContent = 'The page could not load. Please refresh, or WhatsApp +211912399595.';
+  }
+})();
+</script></body></html>
